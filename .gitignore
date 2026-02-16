@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.fb_session/
+fb_cookies.txt
+temp_chrome_profile/
+*.log
+.env
